@@ -1,1 +1,1 @@
-Welcome to the hardway_ruby wiki!
+* Welcome to the hardway_ruby wiki!
